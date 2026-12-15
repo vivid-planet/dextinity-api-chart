@@ -4,6 +4,8 @@ description: Helm chart for a Dextinity API Microservice
 type: application
 
 home: https://www.dextinity.com
+sources:
+  - https://github.com/vivid-planet/dextinity-api-chart
 
 maintainers:
   - name: Daniel Karnutsch
